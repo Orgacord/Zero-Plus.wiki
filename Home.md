@@ -20,7 +20,7 @@ Ready to write some zero+ code of your own?
   - Windows user? [Install and configure Zero+]
   - Mac user? [How I start - Zero+]
   - Having installation problems? 
-- [Zero+ IDEs and Editors](IDEsAndTextEditorPlugins) - Information on how to use your favorite editor with Zero+.
+- [Zero+ IDEs and Editors](Zero+-IDEs-and-Editors) - Information on how to use your favorite editor with Zero+.
 - [Tools for working with Zero+ code](CodeTools) - Formatting, linting, vetting, refactoring, navigation, and visualization.
 - Finding Zero+ Libraries and Packages
 - [Modules](Modules) - documentation on the dependency management system built into the Zero+ command, added in 0.01.
