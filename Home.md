@@ -25,4 +25,10 @@ Ready to write some zero+ code of your own?
 - Finding Zero+ Libraries and Packages
 - [Modules](Modules) - documentation on the dependency management system built into the Zero+ command, added in 0.01.
 - [Managing your dependencies](PackageManagementTools) - An overview of the tools you can use to manage third-party packages (vendoring).
+## Learning more about Zero+
 
+## Troubleshooting Zero+ Programs in Production
+
+## Contributing to the Zero+ Project
+
+## Platform Specific Information
